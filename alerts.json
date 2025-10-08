@@ -1,0 +1,30 @@
+[
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "rule": "transaction_count_7d",
+    "value": "1350",
+    "threshold": 20.0,
+    "timestamp": "2025-10-08T00:36:06.180307Z"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "rule": "transaction_volume_7d",
+    "value": "37105.764102",
+    "threshold": 10000.0,
+    "timestamp": "2025-10-08T00:36:06.180307Z"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "rule": "transaction_count_7d",
+    "value": "81",
+    "threshold": 20.0,
+    "timestamp": "2025-10-08T00:36:06.180307Z"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "rule": "transaction_volume_7d",
+    "value": "92998342.930446",
+    "threshold": 10000.0,
+    "timestamp": "2025-10-08T00:36:06.180307Z"
+  }
+]

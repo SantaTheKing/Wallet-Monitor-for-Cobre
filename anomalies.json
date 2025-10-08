@@ -1,0 +1,1262 @@
+[
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "be6914ffe67fa4316b9e926e25ed5ec9bd8b57e726e569c214359b12a28a293f",
+    "amount": 18.574702,
+    "reason": "Amount is  18.574702 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "8dc099b60ecfd405735e91dfbeaf668f3db9be35a317595b47ff7deab403dbe1",
+    "amount": 198.773604,
+    "reason": "Amount is  198.773604 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "538e87b88f4db88bc72159a86cd43f32c6c40fc15f2cfbffc864486b9e8bf3a2",
+    "amount": 430.9676,
+    "reason": "Amount is  430.9676 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7f5f730452fb54ca7a074fb45ec8baaf5608715f01f0f8ecfe64724ef3bdff1d",
+    "amount": 91.67063,
+    "reason": "Amount is  91.67063 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "6814c8405a77d760e55810ea583ade16a7f08c73b98f4af7145451c130495b25",
+    "amount": 90.2299,
+    "reason": "Amount is  90.2299 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7403ae3ad2f1e99007986c83cd180d9370872bb2a24457732992663d12a0c88e",
+    "amount": 23.06742,
+    "reason": "Amount is  23.06742 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dc8422943c3fe2fb51a14b9facdb2d19d1d9875d60f6e1229df833a79f5d822c",
+    "amount": 37.953839,
+    "reason": "Amount is  37.953839 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "5bb7fe912ed1d4eda57f85466f9f4a94f811ccecbf7c1f3a44aa7cf715f879b1",
+    "amount": 59.0,
+    "reason": "Amount is  59.0 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "e8c0a5d75745cacbc4ae5a841a20e26e55dbd6b0e7b450b1ab1cb35db2b739ed",
+    "amount": 1997.44028,
+    "reason": "Amount is  1997.44028 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fe3695079d21bfd221c2ec83207316e2872224da21901c16d83861fb11f46592",
+    "amount": 28.964956,
+    "reason": "Amount is  28.964956 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "1cce161cd25fcbd7af652ebda034c8af46db62975df37e32058894fca1b9fc3e",
+    "amount": 57.632895,
+    "reason": "Amount is  57.632895 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "dca670d173fb8f4df599e0f84a8a9adc56d29983f91121d077507a3de1e8731b",
+    "amount": 368.576296,
+    "reason": "Amount is  368.576296 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "967ce4c7454e2cc7b77b44defcdf22bd95e9b7172b885cb4c40cc5546bd17c19",
+    "amount": 9.644758,
+    "reason": "Amount is  9.644758 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "708bef754aebc0593f4402cc9af60b8ef8babf3d4d148473f79764350ba7f053",
+    "amount": 13.238747,
+    "reason": "Amount is  13.238747 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "fd502c1b4a80b562fd82f8e16b3032356ec4f248be93b8fc72c29ad37c311893",
+    "amount": 396.756491,
+    "reason": "Amount is  396.756491 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "874fbcb559b6629636f37bf889bfb53094c1c4651ec095bd3d61dfcb95481ea9",
+    "amount": 186.046,
+    "reason": "Amount is  186.046 larger than historical median"
+  },
+  {
+    "wallet": "TU4vEruvZwLLkSfV9bNw12EJTPvNr7Pvaa",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "25ba54f08f3df7feb74045a21431366d85587191d14ebc7942d82d2b6b93c100",
+    "amount": 114.32456,
+    "reason": "Amount is  114.32456 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "7a87e1867331e1ceb2cd1663710c93469e0b494fe4ead8e23dbb4f0b464b368c",
+    "amount": 10324097.505394,
+    "reason": "Amount is  10324097.505394 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "53ff90d5802fcef5172609078d1fa8ad806eec760be82b7dce3784eba11aadb0",
+    "amount": 9030.7091,
+    "reason": "Amount is  9030.7091 larger than historical median"
+  },
+  {
+    "wallet": "TWpqsYjAw7rFPmWeZcwKQanCS6Kk8f5dhT",
+    "anomaly_type": "large_transaction",
+    "transaction_id": "edcee762a8936076ed798c0656de9a32d1a4feeee38189ec8b8a070f499a57e4",
+    "amount": 456244.718069,
+    "reason": "Amount is  456244.718069 larger than historical median"
+  }
+]
