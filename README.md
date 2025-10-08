@@ -4,7 +4,7 @@ Sistema de monitoreo y análisis de transacciones de wallets TRON que procesa ar
 
 ## Dashboard:
 Analisis BI de transacciones Tron: métricas clave, patrones de actividad y alertas automáticas:
-![WalletMonitor Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzAwMjEzMzAtYzRmMy00MWU1LTkzNGQtOTQwNTE3M2E4ZWZiIiwidCI6IjYxMmVmMjI1LTZmZTgtNGM3Mi1hNjg5LTdlYWM5OTk2ODJlZCIsImMiOjR9)
+[🔗 Ver Dashboard en Power BI](https://app.powerbi.com/view?r=eyJrIjoiMzAwMjEzMzAtYzRmMy00MWU1LTkzNGQtOTQwNTE3M2E4ZWZiIiwidCI6IjYxMmVmMjI1LTZmZTgtNGM3Mi1hNjg5LTdlYWM5OTk2ODJlZCIsImMiOjR9)
 
 ## Descripción
 
